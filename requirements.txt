@@ -1,0 +1,4 @@
+# The main `run` command needs nothing from this list (built-in Python only).
+# These are for the dashboard and the tests.
+streamlit>=1.50,<2
+pytest>=7.0

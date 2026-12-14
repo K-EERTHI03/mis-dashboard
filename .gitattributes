@@ -1,0 +1,6 @@
+# The Mac/Linux script must keep Unix line endings, or it won't start there.
+run text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+# Windows batch files need Windows line endings.
+*.cmd text eol=crlf

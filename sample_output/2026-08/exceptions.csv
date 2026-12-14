@@ -1,0 +1,6 @@
+source,record_id,exception_type,note
+bank,T26081200447,unmatched,Bank charge not booked in Tally
+tally,PMT-2043,duplicate,Same payment entered twice (see PMT-2030)
+tally,RCT-0484,amount_mismatch,Bank credit is Rs 11.80 less than vouchers RCT-0484 + RCT-0485: customer's bank deducted charges
+tally,RCT-0485,amount_mismatch,Bank credit is Rs 11.80 less than vouchers RCT-0484 + RCT-0485: customer's bank deducted charges
+tally,RCT-0497,needs_review,Booked as a Receipt but the money went out (Being payment to Safesite Security); correct the voucher type in Tally

@@ -1,0 +1,25 @@
+# Python leftovers
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Our run output and database (sample output for July-Sept goes in sample_output/)
+output/
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.db
+
+# Never commit the confidential input data or the brief
+*.pdf
+sap_invoices.csv
+tally_vouchers.csv
+bank_statement.csv
+opening_balances.json
+answer_key_july/
+answer_key*/
+Zenalyst_MIS_Assignment_Data/
+
+# Streamlit secrets, if ever used (never commit them)
+.streamlit/secrets.toml

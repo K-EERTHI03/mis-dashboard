@@ -1,0 +1,27 @@
+# Dashboard look and settings. Streamlit reads this file from the folder it
+# is started in, so dashboard.cmd / dashboard.sh start in the project folder.
+# The rest of the design (Inter font, cards, login page) is in dashboard/style.css.
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"              # indigo: buttons, tabs, selections
+backgroundColor = "#F8FAFC"           # page background
+secondaryBackgroundColor = "#FFFFFF"  # input boxes: white, like the cards
+textColor = "#0F172A"
+font = "Inter, system-ui, sans-serif"   # Inter is loaded by dashboard/style.css
+headingFont = "Inter, system-ui, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#0F172A"           # dark navy sidebar
+secondaryBackgroundColor = "#1E293B"
+textColor = "#E2E8F0"
+
+[client]
+toolbarMode = "minimal"               # hide Streamlit's developer menu
+
+[server]
+address = "localhost"                 # only this computer can open it (confidential data)
+headless = false
+
+[browser]
+gatherUsageStats = false

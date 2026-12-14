@@ -1,0 +1,11 @@
+source,record_id,exception_type,note
+sap,5100079539,duplicate,"Same bill entered twice in SAP (see 5100079124, HEH/752/26-27); Tally voucher PMT-2273 pays this copy, so the bill was paid twice"
+tally,PMT-2325,duplicate,Same payment entered twice (see PMT-2322)
+tally,PMT-2361,duplicate,Same payment entered twice (see PMT-2354)
+tally,PMT-2383,unmatched,Cheque 000372 not yet cleared by the bank; check the next statement
+tally,PMT-2399,unmatched,Cheque 000370 not yet cleared by the bank; check the next statement
+tally,PMT-2401,unmatched,Cheque 000371 not yet cleared by the bank; check the next statement
+tally,RCT-0530,amount_mismatch,Bank credit is Rs 29.50 less than the voucher: customer's bank deducted charges
+tally,RCT-0542,amount_mismatch,Bank credit is Rs 29.50 less than vouchers RCT-0543 + RCT-0542: customer's bank deducted charges
+tally,RCT-0543,amount_mismatch,Bank credit is Rs 29.50 less than vouchers RCT-0543 + RCT-0542: customer's bank deducted charges
+tally,RCT-0578,unmatched,No matching bank line found; check the bank statement

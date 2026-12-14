@@ -1,0 +1,24 @@
+#!/bin/sh
+# One-command entry point for Mac and Linux:
+#     ./run --input <folder> --output <folder>
+# It finds Python 3 and runs the misdash package that sits next to this script.
+
+DIR="$(cd "$(dirname "$0")" && pwd)"
+
+# Use the first Python that really starts and is version 3.9 or newer.
+# (On some machines "python3" exists but is only a placeholder, so we test it.)
+PY=""
+for candidate in python3 python; do
+    if "$candidate" -c 'import sys; sys.exit(0 if sys.version_info >= (3, 9) else 1)' >/dev/null 2>&1; then
+        PY="$candidate"
+        break
+    fi
+done
+if [ -z "$PY" ]; then
+    echo "Python 3.9 or newer was not found. Please install it and try again." >&2
+    exit 1
+fi
+
+# PYTHONPATH tells Python where to find the misdash folder, so the command
+# works from any current folder (and relative --input paths still work).
+PYTHONPATH="$DIR${PYTHONPATH:+:$PYTHONPATH}" exec "$PY" -m misdash "$@"
